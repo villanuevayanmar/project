@@ -1,0 +1,122 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: honeydew;
+}
+
+.header {
+    background-color: darkgreen;
+    color: white;
+    padding: 15px 25px;
+    position: relative;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+.navigation {
+    background-color: white;
+    padding: 15px 25px;
+    border-bottom: 1px solid lightgray;
+}
+
+.navigation a {
+    color: darkgreen;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: forestgreen;
+}
+
+.main {
+    padding: 25px;
+}
+
+.main h1 {
+    color: darkgreen;
+}
+
+.summary {
+    display: block;
+    margin: 25px 0;
+}
+
+.summary-box {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.summary-box h3 {
+    color: slategray;
+    font-size: 15px;
+}
+
+.summary-box h2 {
+    color: darkgreen;
+}
+
+.section {
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+.section h2 {
+    color: darkgreen;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin-top: 15px;
+}
+
+th {
+    background-color: darkgreen;
+    color: white;
+}
+
+th, td {
+    padding: 8px 4px;
+    text-align: left;
+    border: 1px solid lightgray;
+    font-size: 12px;
+    overflow-wrap: break-word;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    padding: 5px;
+}
+
+.footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
