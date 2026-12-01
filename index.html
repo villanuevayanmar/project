@@ -1,64 +1,21 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="PayTrack is a static classroom prototype of a payroll-management interface.">
-    <title>PayTrack — Login</title>
+    <title>PayTrack - Login</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="login-body">
-
-    <main class="login-layout">
-        <!-- INTRODUCTION: explains what this classroom prototype contains. -->
-        <section class="login-intro" aria-labelledby="intro-title">
-            <a class="brand-lockup" href="index.html" aria-label="PayTrack home">
-                <span class="brand-mark" aria-hidden="true">PT</span>
-                <span>PayTrack</span>
-            </a>
-
-            <div class="intro-copy">
-                <p class="eyebrow">PAYROLL MANAGEMENT SYSTEM</p>
-                <h1 id="intro-title">PayTrack starts with an empty employee register.</h1>
-                <p>PayTrack is a classroom prototype for viewing employee records and payroll summaries. It currently contains no real payroll data.</p>
-            </div>
-
-            <!-- PAGE FLOW: the three steps required for the finals activity. -->
-            <ol class="page-flow">
-                <li><span>01</span>Login</li>
-                <li><span>02</span>Dashboard</li>
-                <li><span>03</span>Log out</li>
-            </ol>
-
-            <p class="intro-footnote">Static demonstration · HTML and CSS only</p>
-        </section>
-
-        <!-- LOGIN FORM: required fields lead to the dashboard preview. -->
-        <section class="login-panel" aria-labelledby="login-title">
-            <div class="login-form-wrap">
-                <p class="form-kicker">ACCOUNT ACCESS</p>
-                <h2 id="login-title">Open the dashboard</h2>
-                <p class="form-description">Enter any username and password to continue to the preview. This page does not verify accounts.</p>
-
-                <form class="login-form" action="dashboard.html" method="get">
-                    <div class="form-field">
-                        <label for="username">Username</label>
-                        <input type="text" id="username" placeholder="Enter a username" autocomplete="off" required>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="password">Password</label>
-                        <input type="password" id="password" placeholder="Enter a password" autocomplete="off" required>
-                    </div>
-
-                    <button type="submit">Login</button>
-                </form>
-
-                <p class="form-notice"><strong>Prototype note</strong> Both fields must be filled in, but no account is checked and the entries are not saved.</p>
-            </div>
-            <footer class="login-footer">PayTrack · Payroll interface prototype</footer>
-        </section>
-    </main>
-
+<body>
+    <div class="login">
+        <h1>PayTrack</h1>
+        <p>Payroll Management System</p>
+        <form action="dashboard.html" method="get">
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
 </body>
 </html>
