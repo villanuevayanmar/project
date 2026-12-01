@@ -1,144 +1,108 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="PayTrack payroll workspace preview with empty employee and payroll records.">
-    <title>PayTrack — Payroll desk</title>
-    <link rel="stylesheet" href="style.css">
+    <title>PayTrack - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
 </head>
-<body class="dashboard-body">
-
-    <!-- SIDEBAR: fixed on desktop and moved above the page on mobile. -->
-    <aside class="sidebar">
-        <a class="sidebar-brand" href="#overview" aria-label="PayTrack dashboard">
-            <span class="brand-mark sidebar-mark" aria-hidden="true">PT</span>
-            <span>PayTrack</span>
-        </a>
-        <p class="sidebar-caption">PAYROLL RECORDS</p>
-
-        <nav class="sidebar-nav" aria-label="Dashboard sections">
-            <a href="#overview">Overview</a>
-            <a href="#employees">Employee register</a>
-            <a href="#payroll">Payroll run</a>
-            <a href="#rules">Payroll rules</a>
-            <a href="#limits">Prototype limits</a>
-        </nav>
-
-        <!-- LOGOUT: returns to the login page. -->
-        <a class="logout-link" href="index.html">Log out</a>
-    </aside>
-
-    <!-- MAIN CONTENT: only project facts are shown; no sample payroll data. -->
-    <main class="dashboard-main">
-        <header class="page-heading" id="overview">
-            <div>
-                <p class="breadcrumb">PayTrack / Dashboard</p>
-                <h1>Payroll desk</h1>
-                <p class="page-summary">A record-first view of the payroll workspace. This project currently has no employee records or configured pay run.</p>
+<body>
+    <div class="header">
+        <h2>PayTrack</h2>
+        <p>Payroll Management System</p>
+    </div>
+    <div class="navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#employees">Employees</a>
+        <a href="#payroll">Payroll</a>
+        <a href="index.html">Logout</a>
+    </div>
+    <div class="main">
+        <h1>Dashboard</h1>
+        <p>Welcome to PayTrack!</p>
+        <div class="summary">
+            <div class="summary-box">
+                <h3>Total Employees</h3>
+                <h2>3</h2>
             </div>
-            <p class="project-stamp">STATIC CLASSROOM PROTOTYPE</p>
-        </header>
-
-        <!-- EMPLOYEE REGISTER: a real empty state replaces fictional employees. -->
-        <section class="content-section register-section" id="employees" aria-labelledby="employees-title">
-            <div class="section-heading">
-                <div>
-                    <p class="section-number">01 / RECORDS</p>
-                    <h2 id="employees-title">Employee register</h2>
-                </div>
-                <p class="section-context">0 employee records in this demonstration</p>
+            <div class="summary-box">
+                <h3>Total Basic Salaries</h3>
+                <h2>₱63,000</h2>
             </div>
-
-            <div class="table-shell">
-                <table>
-                    <thead>
-                        <tr>
-                            <th scope="col">Employee ID</th>
-                            <th scope="col">Employee name</th>
-                            <th scope="col">Department</th>
-                            <th scope="col">Employment status</th>
-                        </tr>
-                    </thead>
-                </table>
-                <div class="empty-state" role="status">
-                    <span class="empty-rule" aria-hidden="true"></span>
-                    <div>
-                        <h3>No employee records yet</h3>
-                        <p>No names, employee IDs, departments, or employment details have been added to this project.</p>
-                    </div>
-                </div>
+            <div class="summary-box">
+                <h3>Payroll Status</h3>
+                <h2>Pending</h2>
             </div>
-        </section>
-
-        <!-- PAYROLL RUN: no fabricated pay period or calculated totals. -->
-        <section class="content-section payroll-section" id="payroll" aria-labelledby="payroll-title">
-            <div class="section-heading">
-                <div>
-                    <p class="section-number">02 / PAY RUN</p>
-                    <h2 id="payroll-title">Payroll run</h2>
-                </div>
-                <p class="section-context">No pay period configured</p>
-            </div>
-
-            <div class="payroll-empty">
-                <div class="payroll-empty-copy">
-                    <h3>There is no payroll run to review.</h3>
-                    <p>Gross pay, deductions, and net pay are not calculated in this HTML and CSS prototype.</p>
-                </div>
-                <div class="payroll-columns" aria-label="Payroll fields that are not yet calculated">
-                    <span>Gross pay</span>
-                    <span>Deductions</span>
-                    <span>Net pay</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- RULES: explains why deduction amounts are intentionally absent. -->
-        <section class="content-section rules-section" id="rules" aria-labelledby="rules-title">
-            <div class="section-heading">
-                <div>
-                    <p class="section-number">03 / CONFIGURATION</p>
-                    <h2 id="rules-title">Payroll rules</h2>
-                </div>
-            </div>
-
-            <div class="rules-copy">
-                <h3>No payroll rules have been provided.</h3>
-                <p>This project has no configured salary schedules, contribution rates, tax rules, or organization-specific deduction settings. Amounts are left out rather than guessed.</p>
-            </div>
-        </section>
-
-        <!-- LIMITS: makes the static prototype's behavior explicit. -->
-        <section class="content-section limits-section" id="limits" aria-labelledby="limits-title">
-            <div class="section-heading">
-                <div>
-                    <p class="section-number">04 / SCOPE</p>
-                    <h2 id="limits-title">What this prototype does—and does not do</h2>
-                </div>
-            </div>
-
-            <dl class="limits-list">
-                <div>
-                    <dt>Account access</dt>
-                    <dd>The login form checks for two non-empty fields. It does not verify a username or password.</dd>
-                </div>
-                <div>
-                    <dt>Employee data</dt>
-                    <dd>Records are not stored or retrieved. The register remains empty.</dd>
-                </div>
-                <div>
-                    <dt>Payroll calculation</dt>
-                    <dd>Salary, deductions, and take-home pay are not calculated.</dd>
-                </div>
-            </dl>
-        </section>
-
-        <footer class="dashboard-footer">
-            <span>PayTrack · Payroll interface prototype</span>
-            <a href="index.html">Return to login</a>
-        </footer>
-    </main>
-
+        </div>
+        <div class="section" id="employees">
+            <h2>Employee Records</h2>
+            <table>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Name</th>
+                    <th>Position</th>
+                    <th>Basic Salary</th>
+                </tr>
+                <tr>
+                    <td>EMP-001</td>
+                    <td>Alex Santos</td>
+                    <td>Manager</td>
+                    <td>₱25,000</td>
+                </tr>
+                <tr>
+                    <td>EMP-002</td>
+                    <td>Jamie Cruz</td>
+                    <td>Accountant</td>
+                    <td>₱20,000</td>
+                </tr>
+                <tr>
+                    <td>EMP-003</td>
+                    <td>Sam Reyes</td>
+                    <td>Staff</td>
+                    <td>₱18,000</td>
+                </tr>
+            </table>
+        </div>
+        <div class="section" id="payroll">
+            <h2>Payroll Summary</h2>
+            <table>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Gross Pay</th>
+                    <th>Deductions</th>
+                    <th>Net Pay</th>
+                </tr>
+                <tr>
+                    <td>EMP-001</td>
+                    <td>₱27,000</td>
+                    <td>₱2,500</td>
+                    <td>₱24,500</td>
+                </tr>
+                <tr>
+                    <td>EMP-002</td>
+                    <td>₱21,500</td>
+                    <td>₱2,000</td>
+                    <td>₱19,500</td>
+                </tr>
+                <tr>
+                    <td>EMP-003</td>
+                    <td>₱19,000</td>
+                    <td>₱1,500</td>
+                    <td>₱17,500</td>
+                </tr>
+            </table>
+        </div>
+        <div class="section">
+            <h2>Types of Deductions</h2>
+            <ul>
+                <li>SSS Contribution</li>
+                <li>PhilHealth Contribution</li>
+                <li>Pag-IBIG Contribution</li>
+                <li>Withholding Tax</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer">
+        <p>PayTrack Payroll Management System</p>
+    </div>
 </body>
 </html>
